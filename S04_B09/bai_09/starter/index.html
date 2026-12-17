@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký gian hàng Hội chợ Sân Trường</title>
+  </head>
+  <body>
+    <header>
+      <p>Hội chợ ẩm thực Sân Trường</p>
+      <nav>
+        <ul>
+          <li><a href="#thong-tin">Thông tin chung</a></li>
+          <li><a href="#loai-gian">Loại gian hàng</a></li>
+          <li><a href="#quy-dinh">Quy định</a></li>
+          <li><a href="#dang-ky">Đăng ký</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Đăng ký gian hàng hội chợ ẩm thực</h1>
+      <p>Mỗi câu lạc bộ, nhóm bạn hoặc lớp được đăng ký một gian. Hạn đăng ký: <strong>hết ngày 5 tháng 12</strong>.</p>
+      <section id="thong-tin">
+        <h2>Thông tin chung</h2>
+        <table>
+          <tbody>
+            <tr>
+              <th>Thời gian</th>
+              <td>Thứ Bảy 12 và Chủ nhật 13 tháng 12</td>
+            </tr>
+            <tr>
+              <th>Địa điểm</th>
+              <td>Sân bóng rổ khu A</td>
+            </tr>
+            <tr>
+              <th>Giờ mở cửa</th>
+              <td>Từ 16 giờ đến 21 giờ</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="loai-gian">
+        <h2>Loại gian hàng</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Loại gian</th>
+              <th>Diện tích</th>
+              <th>Phí một ngày</th>
+              <th>Phí hai ngày</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gian câu lạc bộ</td>
+              <td rowspan="2">2 m x 2 m</td>
+              <td colspan="2">Miễn phí, cần giấy giới thiệu của khoa</td>
+            </tr>
+            <tr>
+              <td>Gian nhỏ</td>
+              <td>100.000 đồng</td>
+              <td>180.000 đồng</td>
+            </tr>
+            <tr>
+              <td>Gian vừa</td>
+              <td>3 m x 2 m</td>
+              <td>150.000 đồng</td>
+              <td>270.000 đồng</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">Phí đã gồm một bàn, hai ghế và một ổ điện.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+      <section id="quy-dinh">
+        <h2>Quy định</h2>
+        <ul>
+          <li>Chỉ dùng bếp điện hoặc bếp từ, không dùng bếp than.</li>
+          <li>Mỗi gian tự mang thùng rác và dọn sạch trước 22 giờ.</li>
+          <li>Món bán ra ghi rõ giá trên bảng.</li>
+        </ul>
+        <section>
+          <h3>Sau khi đăng ký</h3>
+          <ol>
+            <li>Nhận thư xác nhận trong hai ngày.</li>
+            <li>Nộp phí tại văn phòng đoàn khoa.</li>
+            <li>Nhận số gian vào chiều thứ Sáu 11 tháng 12.</li>
+          </ol>
+        </section>
+      </section>
+      <section id="dang-ky">
+        <h2>Đăng ký</h2>
+        <form action="/dang-ky-gian-hang" method="post">
+          <p>
+            <label for="ten-gian-hang">Tên gian hàng</label>
+            <input type="text" id="ten-gian-hang" name="ten_gian_hang" required minlength="3" maxlength="40" placeholder="Ví dụ: Góc Chè Khúc Bạch">
+          </p>
+          <p>
+            <label for="nguoi-dai-dien">Người đại diện</label>
+            <input type="text" id="nguoi-dai-dien" name="nguoi_dai_dien" required minlength="2">
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="ten@example.com">
+          </p>
+          <p>
+            <label for="so-dien-thoai">Số điện thoại</label>
+            <input type="tel" id="so-dien-thoai" name="so_dien_thoai" required pattern="0[0-9]{9}" placeholder="0912345678">
+          </p>
+          <p>
+            <label for="loai-gian-dang-ky">Loại gian</label>
+            <select id="loai-gian-dang-ky" name="loai_gian">
+              <option value="gian_clb">Gian câu lạc bộ</option>
+              <option value="gian_nho">Gian nhỏ</option>
+              <option value="gian_vua">Gian vừa</option>
+            </select>
+          </p>
+          <p>
+            Ngày tham gia:
+            <input type="checkbox" id="thu-bay" name="ngay" value="thu_bay">
+            <label for="thu-bay">Thứ Bảy 12 tháng 12</label>
+            <input type="checkbox" id="chu-nhat" name="ngay" value="chu_nhat">
+            <label for="chu-nhat">Chủ nhật 13 tháng 12</label>
+          </p>
+          <p>
+            <label for="so-nguoi">Số người trực gian</label>
+            <input type="number" id="so-nguoi" name="so_nguoi" required min="2" max="4" value="2">
+          </p>
+          <p>
+            Loại bếp:
+            <input type="radio" id="bep-dien" name="loai_bep" value="bep_dien" required>
+            <label for="bep-dien">Bếp điện</label>
+            <input type="radio" id="bep-tu" name="loai_bep" value="bep_tu">
+            <label for="bep-tu">Bếp từ</label>
+            <input type="radio" id="khong-bep" name="loai_bep" value="khong_bep">
+            <label for="khong-bep">Không cần bếp</label>
+          </p>
+          <p>
+            <label for="mo-ta">Mô tả món bán</label>
+            <textarea id="mo-ta" name="mo_ta" required minlength="20" maxlength="300" placeholder="Ví dụ: chè khúc bạch, trà tắc; giá từ 15.000 đồng"></textarea>
+          </p>
+          <button type="submit">Gửi đăng ký</button>
+          <button type="reset">Nhập lại</button>
+        </form>
+      </section>
+    </main>
+    <aside>
+      <h2>Liên hệ ban tổ chức</h2>
+      <p>Văn phòng đoàn khoa, tầng 2 nhà A, từ 14 giờ đến 17 giờ các ngày trong tuần.</p>
+    </aside>
+    <footer>
+      <p>Hội chợ ẩm thực Sân Trường là bối cảnh hư cấu của bài thực hành.</p>
+    </footer>
+  </body>
+</html>

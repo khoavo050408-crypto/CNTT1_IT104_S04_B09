@@ -1,0 +1,38 @@
+Nội dung của trang đăng ký gian hàng. Chép chữ từ đây vào index.html, không đổi câu chữ.
+Các dòng trong ngoặc đơn là ghi chú cho bạn, không đưa vào trang.
+
+Tên trang trên tab: Đăng ký gian hàng Hội chợ Sân Trường
+
+(Phần đầu trang hiển thị)
+Hội chợ ẩm thực Sân Trường
+(Thanh điều hướng: bốn liên kết tới bốn mục của nội dung chính, xem đề)
+
+(Nội dung chính)
+Đăng ký gian hàng hội chợ ẩm thực
+Mỗi câu lạc bộ, nhóm bạn hoặc lớp được đăng ký một gian. Hạn đăng ký: hết ngày 5 tháng 12.
+
+Thông tin chung
+(bảng thứ nhất, xem đề)
+
+Loại gian hàng
+(bảng thứ hai, xem đề)
+
+Quy định
+Chỉ dùng bếp điện hoặc bếp từ, không dùng bếp than.
+Mỗi gian tự mang thùng rác và dọn sạch trước 22 giờ.
+Món bán ra ghi rõ giá trên bảng.
+
+Sau khi đăng ký
+Nhận thư xác nhận trong hai ngày.
+Nộp phí tại văn phòng đoàn khoa.
+Nhận số gian vào chiều thứ Sáu 11 tháng 12.
+
+Đăng ký
+(biểu mẫu đăng ký, các ô theo bảng trong đề)
+
+(Nội dung phụ)
+Liên hệ ban tổ chức
+Văn phòng đoàn khoa, tầng 2 nhà A, từ 14 giờ đến 17 giờ các ngày trong tuần.
+
+(Chân trang)
+Hội chợ ẩm thực Sân Trường là bối cảnh hư cấu của bài thực hành.
